@@ -1,5 +1,7 @@
 # Corvus Android — Autonomous Agentic Mobile Browser
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/rookery-labs/corvus-android/badge)](https://scorecard.dev/viewer/?uri=github.com/rookery-labs/corvus-android)
+
 The core Android mobile browser application of the **Corvus** ecosystem, built as a fork of Mozilla Fenix powered by GeckoView, Jetpack Compose, ONNX Runtime Mobile, and local SLM inference.
 
 ## Architecture & Core Modules
